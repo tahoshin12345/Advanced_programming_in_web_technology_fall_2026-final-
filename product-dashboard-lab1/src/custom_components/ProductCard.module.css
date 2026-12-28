@@ -1,0 +1,25 @@
+.card {
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-md);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  background: var(--color-card);
+  color: var(--color-text);
+  font-size: var(--font-size-base);
+}
+
+.name {
+  font-size: var(--font-size-lg);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.category {
+  color: var(--color-muted);
+  margin-bottom: var(--spacing-sm);
+}
+
+.link {
+  color: var(--color-primary);
+  font-weight: bold;
+}
